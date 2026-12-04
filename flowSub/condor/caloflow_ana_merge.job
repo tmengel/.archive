@@ -1,0 +1,17 @@
+# Merge + summary of the CaloFlow performance analysis; submit after all analysis jobs are done.
+initialDir          = /sphenix/user/tmengel/flowSub/condor
+Universe            = vanilla
+Executable          = $(initialDir)/caloflow_ana_merge.sh
+request_memory      = 4GB
+Priority            = 20
+tag                 = UNSET
+samples             = mb,jet10,jet20,jet30
+nExpect             = 150
+logDir              = $(initialDir)/logs/caloflow_ana/$(tag)
+batch_name          = caloflow_ana_merge
+Output              = $(logDir)/merge.out
+Error               = $(logDir)/merge.err
+# the site requires the condor user log under /tmp/ (local to the submit node)
+Log                 = /tmp/condorjob-tmengel.log
+Arguments           = "$(tag) $(samples) $(nExpect)"
+Queue

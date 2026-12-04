@@ -1,0 +1,15 @@
+# Submitted by run_stitch_chain.sh: one job per line of argsFile ("<mode> <tag> [<sample> <first> <n>]")
+Universe       = vanilla
+initialDir     = /sphenix/user/tmengel/flowSub/crosschecks/uecomp
+Executable     = $(initialDir)/stitch_part.sh
+request_memory = 4GB
+Priority       = 20
+batch_name     = uecomp_stitch_$(stage)
+Output         = $(initialDir)/logs/stitch_$(stage)/job-$(Process).out
+Error          = $(initialDir)/logs/stitch_$(stage)/job-$(Process).err
+Log            = /tmp/condorjob-tmengel.log
+# optional cross-section file override, passed to stitch_part.sh as XSECFILE (empty = output/xsec_<tag>.txt)
+xsecFile       =
+environment    = "XSECFILE=$(xsecFile)"
+Arguments      = "$(jobargs)"
+Queue jobargs from $(argsFile)

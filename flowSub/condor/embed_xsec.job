@@ -1,0 +1,11 @@
+# Effective cross sections of the embedding production (crosschecks/uecomp/macros/embed_xsec.C, 300 files per trigger)
+Universe       = vanilla
+initialDir     = /sphenix/user/tmengel/flowSub/condor
+Executable     = $(initialDir)/embed_xsec.sh
+request_memory = 2GB
+Priority       = 20
+batch_name     = embed_xsec
+Output         = $(initialDir)/logs/emcflow/xsec.out
+Error          = $(initialDir)/logs/emcflow/xsec.err
+Log            = /tmp/condorjob-tmengel.log
+Queue 1

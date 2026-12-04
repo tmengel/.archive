@@ -1,0 +1,14 @@
+# Seed trees from an argument list ("<sample> <segment>:<half> ..." per line, 100 DSTs per job), see
+# run_jes_chain.sh
+Universe       = vanilla
+initialDir     = /sphenix/user/tmengel/flowSub/condor
+Executable     = $(initialDir)/seedtree.sh
+request_memory = 3GB
+Priority       = 20
+trigger        = Jet20
+batch_name     = seeds_$(trigger)
+Output         = $(initialDir)/logs/seeds/$(trigger)/job-$(Cluster)-$(Process).out
+Error          = $(initialDir)/logs/seeds/$(trigger)/job-$(Cluster)-$(Process).err
+Log            = /tmp/condorjob-tmengel.log
+Arguments      = "$(jobargs)"
+Queue jobargs from $(argsFile)

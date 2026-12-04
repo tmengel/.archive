@@ -1,0 +1,29 @@
+initialDir          = /sphenix/user/tmengel/flowSub/condor
+Universe            = vanilla
+Executable          = $(initialDir)/caloflow_sim.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+# a full MB segment peaks at 3.5 GB (G4Hits read in full), Jet30 at 2.4 GB; the segments of a
+# job run one after the other, so this does not grow with segPerJob
+request_memory      = 4GB
+Priority            = 20
+versionTag          = v001_09232026
+# override on the command line, e.g.
+#   mkdir -p logs/caloflow_sim/<tag>_mb_psi2truth && condor_submit caloflow_sim.job -a "versionTag = <tag>" -a "sample = mb" -a "nSegments = 1000" -a "nJobs = 100"
+# (the log directory must exist before condor_submit). submit_caloflow_all.sh submits every sample and Psi2.
+sample              = jet30
+psi2                = truth
+# segments firstSegment .. firstSegment + nSegments - 1, segPerJob per job;
+# nJobs must be ceil(nSegments / segPerJob) (submit_caloflow_all.sh computes it)
+firstSegment        = 0
+nSegments           = 15000
+segPerJob           = 10
+nJobs               = 1500
+batch_name          = caloflow_sim_$(sample)_psi2$(psi2)
+condorDir           = $(initialDir)/logs/caloflow_sim/$(versionTag)_$(sample)_psi2$(psi2)
+Output              = $(condorDir)/caloflow_sim-$(PROCESS).out
+Error               = $(condorDir)/caloflow_sim-$(PROCESS).err
+Log                 = /tmp/condorjob-tmengel.log
+segment             = $(firstSegment) + $(PROCESS) * $(segPerJob)
+endSegment          = $(firstSegment) + $(nSegments)
+Arguments           = "$INT(segment) $(versionTag) $(sample) $(psi2) $(segPerJob) $INT(endSegment)"
+Queue $(nJobs)

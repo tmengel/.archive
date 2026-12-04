@@ -1,0 +1,12 @@
+# one job per line of argsFile ("<pass> <sample> <first> <n>")
+Universe       = vanilla
+initialDir     = /sphenix/user/tmengel/flowSub/crosschecks/uecomp
+Executable     = $(initialDir)/ue_part.sh
+request_memory = 2GB
+Priority       = 20
+batch_name     = ue_ana_$(pass)
+Output         = $(initialDir)/logs/ue_$(pass)/job-$(Process).out
+Error          = $(initialDir)/logs/ue_$(pass)/job-$(Process).err
+Log            = /tmp/condorjob-tmengel.log
+Arguments      = "$(jobargs)"
+Queue jobargs from $(argsFile)

@@ -1,0 +1,22 @@
+# CaloFlow performance analysis, one block of segments per job. submit_caloflow_ana.sh submits one
+# cluster per sample (it sets tag, sample, segPerJob, nJobs).
+initialDir          = /sphenix/user/tmengel/flowSub/condor
+Universe            = vanilla
+Executable          = $(initialDir)/caloflow_ana.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 2GB
+Priority            = 20
+tag                 = UNSET
+sample              = mb
+segPerJob           = 100
+mode                = truth
+nJobs               = 150
+logDir              = $(initialDir)/logs/caloflow_ana/$(tag)
+batch_name          = caloflow_ana_$(sample)
+Output              = $(logDir)/ana_$(sample)-$(PROCESS).out
+Error               = $(logDir)/ana_$(sample)-$(PROCESS).err
+# the site requires the condor user log under /tmp/ (local to the submit node)
+Log                 = /tmp/condorjob-tmengel.log
+first               = $(PROCESS) * $(segPerJob)
+Arguments           = "$(tag) $(sample) $INT(first) $(segPerJob) $(mode)"
+Queue $(nJobs)

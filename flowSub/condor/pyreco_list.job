@@ -1,0 +1,14 @@
+# PYTHIA-only reco jets from an argument list ("<sample> <segment>:<half> ..." per line, 100 DSTs per job), see
+# run_jes_chain.sh
+Universe       = vanilla
+initialDir     = /sphenix/user/tmengel/flowSub/condor
+Executable     = $(initialDir)/pyreco.sh
+request_memory = 2GB
+Priority       = 20
+trigger        = Jet20
+batch_name     = pyreco_$(trigger)
+Output         = $(initialDir)/logs/pyreco/$(trigger)/job-$(Cluster)-$(Process).out
+Error          = $(initialDir)/logs/pyreco/$(trigger)/job-$(Cluster)-$(Process).err
+Log            = /tmp/condorjob-tmengel.log
+Arguments      = "$(jobargs)"
+Queue jobargs from $(argsFile)

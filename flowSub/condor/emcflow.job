@@ -1,0 +1,21 @@
+# EmcFlowTree on the embedding DSTs (100-event files): condor_submit emcflow.job -a "trigger=Jet20" -a "firstJob=0" -a "nJobs=2000"
+initialDir          = /sphenix/user/tmengel/flowSub/condor
+Universe            = vanilla
+Executable          = $(initialDir)/emcflow.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 2GB
+Priority            = 20
+trigger             = Jet20
+firstSegment        = 0
+firstJob            = 0
+nJobs               = 1
+batch_name          = emcflow_$(trigger)
+condorDir           = $(initialDir)/logs/emcflow/$(trigger)
+job                 = $(firstJob) + $(PROCESS)
+segment             = $(firstSegment) + ($(firstJob) + $(PROCESS)) / 2
+half                = ($(firstJob) + $(PROCESS)) % 2
+Output              = $(condorDir)/job-$INT(job).out
+Error               = $(condorDir)/job-$INT(job).err
+Log                 = /tmp/condorjob-tmengel.log
+Arguments           = "$(trigger) $INT(segment) $INT(half)"
+Queue $(nJobs)

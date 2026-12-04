@@ -1,0 +1,14 @@
+# EmcFlowTree + EmbedQA jobs from an argument list ("<trigger> <segment>:<half> ..." per line, about 20 DSTs per
+# job), see run_emcflow_chain.sh
+Universe       = vanilla
+initialDir     = /sphenix/user/tmengel/flowSub/condor
+Executable     = $(initialDir)/emcflow.sh
+request_memory = 2GB
+Priority       = 20
+trigger        = Jet20
+batch_name     = emcflow_$(trigger)
+Output         = $(initialDir)/logs/emcflow/$(trigger)/job-$(Cluster)-$(Process).out
+Error          = $(initialDir)/logs/emcflow/$(trigger)/job-$(Cluster)-$(Process).err
+Log            = /tmp/condorjob-tmengel.log
+Arguments      = "$(jobargs)"
+Queue jobargs from $(argsFile)

@@ -1,0 +1,21 @@
+initialDir          = /sphenix/user/tmengel/flowSub/condor
+Universe            = vanilla
+Executable          = $(initialDir)/rhosub_data.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 5GB
+Priority            = 20
+run_number          = 54912
+versionTag          = UNSET
+batch_name          = rhosub_data_$(run_number)
+condorDir           = $(initialDir)/logs/rhosub_data/$(versionTag)/$(run_number)
+Output              = $(condorDir)/$(PROCESS).out
+Error               = $(condorDir)/$(PROCESS).err
+Log                 = /tmp/condorjob-tmengel.log
+# override on the command line, e.g. -a "nEvents = 4500" -a "segList = <short list>"
+nEvents             = -1
+segList             = $(initialDir)/data_dsts/dst_calofitting-000$(run_number).list
+# rho eta weights (file, flat, strip, regional) and seed flattening (0/1)
+etaWeights          = file
+seedFlatten         = 0
+Arguments           = "$(file) $(versionTag) $(nEvents) $(etaWeights) $(seedFlatten)"
+Queue file from $(segList)

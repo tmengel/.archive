@@ -1,0 +1,18 @@
+# MBD / sEPD / global vertex for HIJING segments without central DSTs (macros/embed/Fun4All_MbdEpdGlobal.C), one
+# segment per job:  condor_submit mbdepd.job -a "firstSegment=15000" -a "nJobs=10000"
+initialDir          = /sphenix/user/tmengel/flowSub/condor
+Universe            = vanilla
+Executable          = $(initialDir)/mbdepd.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 4GB
+Priority            = 20
+firstSegment        = 15000
+nJobs               = 1
+batch_name          = mbdepd
+condorDir           = $(initialDir)/logs/mbdepd
+Output              = $(condorDir)/job-$(firstSegment)-$(PROCESS).out
+Error               = $(condorDir)/job-$(firstSegment)-$(PROCESS).err
+Log                 = /tmp/condorjob-tmengel.log
+segment             = $(firstSegment) + $(PROCESS)
+Arguments           = "$INT(segment)"
+Queue $(nJobs)

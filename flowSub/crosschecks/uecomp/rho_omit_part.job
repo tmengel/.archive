@@ -1,0 +1,12 @@
+# one job per line of argsFile ("<sample> <first> <n>")
+Universe       = vanilla
+initialDir     = /sphenix/user/tmengel/flowSub/crosschecks/uecomp
+Executable     = $(initialDir)/rho_omit_part.sh
+request_memory = 2GB
+Priority       = 20
+batch_name     = rho_omit_ana
+Output         = $(initialDir)/logs/rhoomit/job-$(Process).out
+Error          = $(initialDir)/logs/rhoomit/job-$(Process).err
+Log            = /tmp/condorjob-tmengel.log
+Arguments      = "$(jobargs)"
+Queue jobargs from $(argsFile)

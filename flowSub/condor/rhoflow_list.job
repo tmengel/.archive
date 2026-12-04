@@ -1,0 +1,14 @@
+# Rho + EMCal flow subtraction trees from an argument list ("<sample> <segment>:<half> ..." per line, PERJOB DSTs per
+# job), see run_jes_chain.sh rfsubmit
+Universe       = vanilla
+initialDir     = /sphenix/user/tmengel/flowSub/condor
+Executable     = $(initialDir)/rhoflow.sh
+request_memory = 3GB
+Priority       = 20
+trigger        = Jet20
+batch_name     = rhoflow_$(trigger)
+Output         = $(initialDir)/logs/rhoflow/$(trigger)/job-$(Cluster)-$(Process).out
+Error          = $(initialDir)/logs/rhoflow/$(trigger)/job-$(Cluster)-$(Process).err
+Log            = /tmp/condorjob-tmengel.log
+Arguments      = "$(jobargs)"
+Queue jobargs from $(argsFile)

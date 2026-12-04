@@ -1,0 +1,16 @@
+# Merge step of the embedding analysis for one trigger (run_emcflow_chain.sh merge with TRIGGERS=<trigger>):
+# emcflow_ana over the trees, hadd of the QA histograms, emcflow_plot and embed_qa_plot.
+#   condor_submit emcflow_merge.job -a "trigger=Jet20"
+Universe       = vanilla
+initialDir     = /sphenix/user/tmengel/flowSub/condor
+Executable     = $(initialDir)/run_emcflow_chain.sh
+request_memory = 6GB
+Priority       = 20
+trigger        = Jet20
+batch_name     = emcflow_merge_$(trigger)
+environment    = "TRIGGERS=$(trigger)"
+Output         = $(initialDir)/logs/emcflow/merge-$(trigger).out
+Error          = $(initialDir)/logs/emcflow/merge-$(trigger).err
+Log            = /tmp/condorjob-tmengel.log
+Arguments      = "merge"
+Queue 1

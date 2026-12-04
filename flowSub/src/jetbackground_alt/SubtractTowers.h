@@ -1,0 +1,126 @@
+#ifndef JETBACKGROUND_SUBTRACTTOWERS_H
+#define JETBACKGROUND_SUBTRACTTOWERS_H
+
+//===========================================================
+/// \file SubtractTowers.h
+/// \brief creates new UE-subtracted towers
+/// \author Dennis V. Perepelitsa
+//===========================================================
+
+#include <fun4all/SubsysReco.h>
+
+#include <cstdint>
+#include <string>
+#include <vector>
+
+// forward declarations
+class PHCompositeNode;
+
+/// \class SubtractTowers
+///
+/// \brief creates new UE-subtracted towers
+///
+/// Using a previously determined background UE density, this module
+/// constructs a new set of towers by subtracting the background from
+/// existing raw towers
+///
+class SubtractTowers : public SubsysReco
+{
+ public:
+  SubtractTowers(const std::string &name = "SubtractTowers");
+  ~SubtractTowers() override {}
+
+  int InitRun(PHCompositeNode *topNode) override;
+  int process_event(PHCompositeNode *topNode) override;
+  int End(PHCompositeNode *topNode) override;
+
+  /// where the flow modulation of the UE comes from
+  enum FlowSource
+  {
+    FLOW_NONE = 0,        // UE as is
+    FLOW_BACKGROUND = 1,  // v2 and Psi2 of the TowerBackground (DetermineTowerBackground, or DetermineTowerFlow
+                          // with set_background_node): 1 + 2 v2 cos 2(phi - Psi2), the existing behaviour
+    FLOW_QN = 2           // the TowerFlowQn node (DetermineTowerFlow): 1 + 2 sum_n v_n cos n(phi - Psi_n) over
+                          // the harmonics of set_flow_harmonics (default n = 2 only); no modulation if the node
+                          // is not valid for the event
+  };
+  /// the existing switch: true = FLOW_BACKGROUND, false = FLOW_NONE
+  void SetFlowModulation(bool use_flow_modulation)
+  {
+    _use_flow_modulation = use_flow_modulation;
+    m_flow_source = use_flow_modulation ? FLOW_BACKGROUND : FLOW_NONE;
+  }
+  void set_flow_source(int source)
+  {
+    m_flow_source = source;
+    _use_flow_modulation = source != FLOW_NONE;
+  }
+  void set_flow_qn_node(const std::string &name) { m_flow_qn_node = name; }
+  /// harmonics used with FLOW_QN (1 .. TowerFlowQn::kMaxHarmonic)
+  void set_flow_harmonics(const std::vector<int> &harmonics) { m_flow_harmonics = harmonics; }
+  void set_towerinfo(bool /*use_towerinfo*/)
+  {
+    // m_use_towerinfo = use_towerinfo;
+  }
+  void set_towerNodePrefix(const std::string &prefix)
+  {
+    m_towerNodePrefix = prefix;
+    return;
+  }
+  // input tower / geometry nodes; an empty tower node (default) means
+  // m_towerNodePrefix + "_CEMC_RETOWER" / "_HCALIN" / "_HCALOUT"
+  void set_emcal_input_node(const std::string &name) { m_emcal_input_node = name; }
+  void set_ihcal_input_node(const std::string &name) { m_ihcal_input_node = name; }
+  void set_ohcal_input_node(const std::string &name) { m_ohcal_input_node = name; }
+  void set_ihcal_geom_node(const std::string &name) { m_ihcal_geom_node = name; }
+  void set_ohcal_geom_node(const std::string &name) { m_ohcal_geom_node = name; }
+  // output tower nodes; empty (default) means
+  // m_towerNodePrefix + "_CEMC_RETOWER_SUB1" / "_HCALIN_SUB1" / "_HCALOUT_SUB1"
+  void set_emcal_output_node(const std::string &name) { m_emcal_output_node = name; }
+  void set_ihcal_output_node(const std::string &name) { m_ihcal_output_node = name; }
+  void set_ohcal_output_node(const std::string &name) { m_ohcal_output_node = name; }
+  // EMCal: subtract the UE of the live area of a retowered tower only,
+  // UE * (1 - dead) * n_good / sum_good (1 - dead) per eta ring, the dead fraction
+  // being what RetowerCEMC stores as chi2; the ring's total UE is unchanged, so a
+  // calibration averaged over all good towers of the ring stays valid
+  void set_ue_live_fraction(bool on) { _ue_live_fraction = on; }
+
+  void set_inputTowerBackgroundNode(const std::string &nodeName)
+  {
+    m_towerBackgroundNode = nodeName;
+  }
+
+ private:
+  int CreateNode(PHCompositeNode *topNode);
+
+  bool _use_flow_modulation{false};
+  int m_flow_source{FLOW_NONE};
+  std::string m_flow_qn_node{"TowerFlowQn"};
+  std::vector<int> m_flow_harmonics{2};
+  unsigned int m_flow_harmonic_mask{0};
+  uint64_t m_n_events{0};
+  uint64_t m_n_modulated{0};
+  uint64_t m_n_clamped{0};
+  bool _ue_live_fraction{false};
+  std::string m_towerNodePrefix{"TOWERINFO_CALIB"};
+  std::string m_towerBackgroundNode{"TowerInfoBackground_Sub2"};
+  std::string m_emcal_input_node;
+  std::string m_ihcal_input_node;
+  std::string m_ohcal_input_node;
+  std::string m_ihcal_geom_node{"TOWERGEOM_HCALIN"};
+  std::string m_ohcal_geom_node{"TOWERGEOM_HCALOUT"};
+  std::string emcal_input_node() const { return m_emcal_input_node.empty() ? m_towerNodePrefix + "_CEMC_RETOWER" : m_emcal_input_node; }
+  std::string ihcal_input_node() const { return m_ihcal_input_node.empty() ? m_towerNodePrefix + "_HCALIN" : m_ihcal_input_node; }
+  std::string ohcal_input_node() const { return m_ohcal_input_node.empty() ? m_towerNodePrefix + "_HCALOUT" : m_ohcal_input_node; }
+  std::string m_emcal_output_node;
+  std::string m_ihcal_output_node;
+  std::string m_ohcal_output_node;
+  std::string emcal_output_node() const { return m_emcal_output_node.empty() ? m_towerNodePrefix + "_CEMC_RETOWER_SUB1" : m_emcal_output_node; }
+  std::string ihcal_output_node() const { return m_ihcal_output_node.empty() ? m_towerNodePrefix + "_HCALIN_SUB1" : m_ihcal_output_node; }
+  std::string ohcal_output_node() const { return m_ohcal_output_node.empty() ? m_towerNodePrefix + "_HCALOUT_SUB1" : m_ohcal_output_node; }
+  std::string EMTowerName;
+  std::string IHTowerName;
+  std::string OHTowerName;
+};
+
+#endif

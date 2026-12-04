@@ -1,0 +1,12 @@
+# seedcmp_fill.C over a block of DSTs of one sample (run_jes_chain.sh seedfill)
+Universe       = vanilla
+initialDir     = /sphenix/user/tmengel/flowSub/condor
+Executable     = $(initialDir)/seedcmp_fill.sh
+request_memory = 2GB
+Priority       = 20
+batch_name     = seedcmp_fill
+Output         = $(initialDir)/logs/pyreco/fill-$(Cluster)-$(Process).out
+Error          = $(initialDir)/logs/pyreco/fill-$(Cluster)-$(Process).err
+Log            = /tmp/condorjob-tmengel.log
+Arguments      = "$(jobargs)"
+Queue jobargs from $(argsFile)

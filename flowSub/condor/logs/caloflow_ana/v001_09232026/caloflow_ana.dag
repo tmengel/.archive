@@ -1,0 +1,12 @@
+# CaloFlow performance analysis, tag v001_09232026: 150 jobs x 100 segments per sample
+JOB ANA_mb /sphenix/user/tmengel/flowSub/condor/caloflow_ana.job
+VARS ANA_mb tag="v001_09232026" sample="mb" segPerJob="100" nJobs="150"
+JOB ANA_jet10 /sphenix/user/tmengel/flowSub/condor/caloflow_ana.job
+VARS ANA_jet10 tag="v001_09232026" sample="jet10" segPerJob="100" nJobs="150"
+JOB ANA_jet20 /sphenix/user/tmengel/flowSub/condor/caloflow_ana.job
+VARS ANA_jet20 tag="v001_09232026" sample="jet20" segPerJob="100" nJobs="150"
+JOB ANA_jet30 /sphenix/user/tmengel/flowSub/condor/caloflow_ana.job
+VARS ANA_jet30 tag="v001_09232026" sample="jet30" segPerJob="100" nJobs="150"
+JOB MERGE /sphenix/user/tmengel/flowSub/condor/caloflow_ana_merge.job
+VARS MERGE tag="v001_09232026" samples="mb,jet10,jet20,jet30" nExpect="150"
+PARENT ANA_mb ANA_jet10 ANA_jet20 ANA_jet30 CHILD MERGE

@@ -1,0 +1,13 @@
+Universe       = vanilla
+initialDir     = /sphenix/user/tmengel/flowSub/crosschecks/uecomp
+Executable     = $(initialDir)/run_stitch.sh
+tag            = v001_10092026
+nSeg           = 15000
+Arguments      = "$(tag) 0 $(nSeg)"
+request_memory = 4GB
+Priority       = 20
+batch_name     = uecomp_stitch_$(tag)
+Output         = $(initialDir)/logs/run_stitch_$(tag).out
+Error          = $(initialDir)/logs/run_stitch_$(tag).err
+Log            = /tmp/condorjob-tmengel.log
+Queue 1

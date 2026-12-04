@@ -1,0 +1,26 @@
+initialDir          = /sphenix/user/tmengel/flowSub/condor
+Universe            = vanilla
+Executable          = $(initialDir)/rhoomit_sim.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+# DST_CALO_CLUSTER + DST_GLOBAL only
+request_memory      = 1500MB
+Priority            = 20
+versionTag          = UNSET
+# override on the command line (submit_uecomp_all.sh does this for every sample); the log
+# directory must exist before condor_submit
+sample              = jet30
+# segments firstSegment .. firstSegment + nSegments - 1, segPerJob per job;
+# nJobs must be ceil(nSegments / segPerJob)
+firstSegment        = 0
+nSegments           = 1000
+segPerJob           = 10
+nJobs               = 100
+batch_name          = rhoomit_sim_$(sample)
+condorDir           = $(initialDir)/logs/rhoomit_sim/$(versionTag)_$(sample)_from$(firstSegment)
+Output              = $(condorDir)/rhoomit_sim-$(PROCESS).out
+Error               = $(condorDir)/rhoomit_sim-$(PROCESS).err
+Log                 = /tmp/condorjob-tmengel.log
+segment             = $(firstSegment) + $(PROCESS) * $(segPerJob)
+endSegment          = $(firstSegment) + $(nSegments)
+Arguments           = "$INT(segment) $(versionTag) $(sample) $(segPerJob) $INT(endSegment)"
+Queue $(nJobs)

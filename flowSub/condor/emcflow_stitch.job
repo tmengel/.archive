@@ -1,0 +1,13 @@
+# Stitched (weighted, leading-pT window) summaries of the embedding analysis, one job per trigger:
+#   condor_submit emcflow_stitch.job        (then ./run_emcflow_chain.sh stitchmerge)
+Universe       = vanilla
+initialDir     = /sphenix/user/tmengel/flowSub/condor
+Executable     = $(initialDir)/run_emcflow_chain.sh
+request_memory = 6GB
+Priority       = 20
+batch_name     = emcflow_stitch
+Output         = $(initialDir)/logs/emcflow/stitch-$(trigger).out
+Error          = $(initialDir)/logs/emcflow/stitch-$(trigger).err
+Log            = /tmp/condorjob-tmengel.log
+Arguments      = "stitch $(trigger)"
+Queue trigger in (Detroit Jet10 Jet15 Jet20 Jet30 Jet40 Jet50)

@@ -1,0 +1,19 @@
+# Au+Au data through Fun4All_CaloFlow_Data.C, one DST_CALOFITTING segment per job (~45k events, ~2.5 h).
+initialDir          = /sphenix/user/tmengel/flowSub/condor
+Universe            = vanilla
+Executable          = $(initialDir)/caloflow_data.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 4GB
+Priority            = 20
+run_number          = 54912
+versionTag          = v001_09232026
+psi2                = sepd
+nEvents             = -1
+batch_name          = caloflow_data_$(run_number)
+condorDir           = $(initialDir)/logs/caloflow_data/$(versionTag)/$(run_number)
+Output              = $(condorDir)/$(PROCESS).out
+Error               = $(condorDir)/$(PROCESS).err
+Log                 = /tmp/condorjob-tmengel.log
+segList             = $(initialDir)/data_dsts/dst_calofitting-000$(run_number).list
+Arguments           = "$(file) $(versionTag) $(psi2) $(nEvents)"
+Queue file from $(segList)

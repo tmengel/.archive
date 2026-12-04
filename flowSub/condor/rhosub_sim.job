@@ -1,0 +1,20 @@
+initialDir          = /sphenix/user/tmengel/flowSub/condor
+Universe            = vanilla
+Executable          = $(initialDir)/rhosub_sim.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 4GB
+Priority            = 20
+versionTag          = UNSET
+batch_name          = rhosub_sim_jet30_$(method)
+condorDir           = $(initialDir)/logs/rhosub_sim/$(versionTag)_$(method)
+Output              = $(condorDir)/rhosub_sim-$(PROCESS).out
+Error               = $(condorDir)/rhosub_sim-$(PROCESS).err
+Log                 = /tmp/condorjob-tmengel.log
+# override on the command line, e.g. -a "method = iter" -a "nSegments = 1000"
+method              = rho
+nSegments           = 15000
+# rho eta weights (file, flat, strip, regional) and seed flattening (0/1)
+etaWeights          = file
+seedFlatten         = 0
+Arguments           = "$(PROCESS) $(versionTag) $(method) $(etaWeights) $(seedFlatten)"
+Queue $(nSegments)
