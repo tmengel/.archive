@@ -1,7 +1,9 @@
 # PPG14
 
 Code from `/sphenix/user/tmengel/PPG14` (files dated 2026-02-19 to 2026-07-06), archived 2026-12-03.
-Paths below this directory are the same as under `/sphenix/user/tmengel/PPG14`.
+Paths below this directory are the same as under `/sphenix/user/tmengel/PPG14`. That directory was
+retired on 2026-12-04: everything in it that was not code or a build product is now in
+`/sphenix/tg/tg01/jets/tmengel/archive/PPG14`, at the same paths.
 
 ## What is here
 
@@ -21,21 +23,26 @@ and the top-level `setup.sh`.
 |---|---|---|
 | `archived_here` | 177 | stored in this directory |
 | `backed_up` | 141 | identical content committed on a remote branch; `location_of_copy` gives `repo:branch:path` |
-| `superseded` | 11 | a newer, different version is committed on a remote branch; this older version is not kept |
+| `superseded` | 11 | a newer, different version is committed on a remote branch; this older version is in the tg01 archive |
 
 So a module here may hold only some of its files. The rest are at the locations in the manifest.
 
-Not in this repository:
-- ROOT files of 100 MB or more (688 files, 1,050.7 GB) were moved on 2026-12-04 to
-  `/sphenix/tg/tg01/jets/tmengel/archive/PPG14`, at the same paths, with a `MANIFEST.tsv` and `md5sums.txt`.
-- Smaller ROOT files, plots and logs.
-- The 8,727 `.list` input lists, kept as `list_files.tar.gz` in the tg01 directory above.
-  `macros/truthjet/fun4all_sim/lists*/makelists.sh` regenerates the simulation lists.
-- Generated autotools files (`configure`, `Makefile.in`, `aclocal.m4`) and build and install trees.
+In the tg01 archive (`/sphenix/tg/tg01/jets/tmengel/archive/PPG14`, with its own `README.md`, a
+`MANIFEST.tsv` and `md5sums.txt`):
+- All ROOT files: the 688 of 100 MB or more (1,050.7 GB) and the 1,919 smaller ones (33.7 GB).
+- Plots (png and pdf), text outputs, and the 11 superseded code versions.
+- `list_files.tar.gz`: the 8,727 `.list` input lists. `macros/truthjet/fun4all_sim/lists*/makelists.sh`
+  regenerates the simulation lists.
+- `macros/jetUEmods/dr03/rootfiles/hadd.out`, the record of the inputs to `dr_04_grl_v3.root`.
+
+Deleted on 2026-12-04:
+- Build and install trees and generated autotools files; `autogen.sh` regenerates the latter.
+- Logs: macro output dumps and the condor log folders, which were already empty.
 - `macros/dijet-unfolding`, a clean, fully pushed clone of `github.com/danjlis/dijet-unfolding` at commit
-  `ce4b733` (deleted 2026-12-04).
+  `ce4b733`.
 
 ## Paths inside the code
 
-The macros use absolute paths under `/sphenix/user/tmengel/PPG14` and `/sphenix/tg/tg01/jets/tmengel`.
+The macros use absolute paths under `/sphenix/user/tmengel/PPG14` (now the tg01 directory above) and
+`/sphenix/tg/tg01/jets/tmengel`.
 `src/jetbackground` was a symlink to `/sphenix/user/tmengel/software/coresoftware/offline/packages/jetbackground`.
