@@ -1,0 +1,12 @@
+initialDir          = /sphenix/user/tmengel/AuAu-Dijets/condor/flow_valid
+Universe            = vanilla
+Executable          = $(initialDir)/flow-skimmer.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 4GB
+Priority            = 20
+condorDir           = /sphenix/user/tmengel/AuAu-Dijets/condor/flow_valid
+Output              = $(condorDir)/logs/jet30fast_01/flow-$(PROCESS).out
+Error               = $(condorDir)/logs/jet30fast_01/flow-$(PROCESS).err
+Log                 = /tmp/flow-condor-$(PROCESS)-$(USER).log
+Arguments           = "$(FILE)"
+Queue FILE, from /sphenix/user/tmengel/AuAu-Dijets/condor/flow_valid/args/jet30fast_flow_args_01.list

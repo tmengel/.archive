@@ -1,0 +1,12 @@
+initialDir          =/sphenix/user/tmengel/AuAu-Dijets/condor/scripts
+Universe            = vanilla
+Executable          = $(initialDir)/eptest.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 10GB
+Priority            = 20
+condorDir           = /sphenix/user/tmengel/AuAu-Dijets/condor
+Output              = $(condorDir)/logs/eptest/data-$(CDBRUN)-$(PROCESS).out
+Error               = $(condorDir)/logs/eptest/data-$(CDBRUN)-$(PROCESS).err
+Log                 = /tmp/condor-data-$(CDBRUN)-$(PROCESS)-$(USER).log
+Arguments           = "$(CDBRUN) $(INFILE) $(OUTFILE)"
+Queue CDBRUN, INFILE, OUTFILE from $(condorDir)/EP_Near_args.list

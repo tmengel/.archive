@@ -1,0 +1,12 @@
+initialDir          =/sphenix/user/tmengel/AuAu-Dijets/condor/scripts
+Universe            = vanilla
+Executable          = $(initialDir)/fun4all-driver.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 10GB
+Priority            = 20
+condorDir           =/sphenix/user/tmengel/AuAu-Dijets/condor
+Output              = $(condorDir)/logs/sim4/hijingpythia-jet$(JETID)-$(RUN)-$(SEG).out
+Error               = $(condorDir)/logs/sim4/hijingpythia-jet$(JETID)-$(RUN)-$(SEG).err
+Log                 = /tmp/condor-hijingpythia-jet$(JETID)-$(RUN)-$(SEG)-$(USER).log
+Arguments           = "$(RUN) $(JETID) $(SEG) $(outfile) $(PROD)"
+Queue SEG, JETID, RUN, outfile PROD from $(condorDir)/args_sim_4.list

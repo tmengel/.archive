@@ -1,0 +1,12 @@
+initialDir          =/sphenix/user/tmengel/AuAu-Dijets/condor/ana502_2024p022_v001
+Universe            = vanilla
+Executable          = $(initialDir)/fun4all-driver.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 10GB
+Priority            = 20
+condorDir           = /sphenix/user/tmengel/AuAu-Dijets/condor/ana502_2024p022_v001
+Output              = $(condorDir)/logs/data-skim-$(PROCESS).out
+Error               = $(condorDir)/logs/data-skim-$(PROCESS).err
+Log                 = /tmp/condor-data-skim-$(PROCESS)-$(User).log
+Arguments           = "$(FILE)"
+Queue FILE from $(initialDir)/new_prod_segs_calofitting.list

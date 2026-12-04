@@ -1,0 +1,185 @@
+status	path	size_bytes	modified	location_of_copy
+archived_here	calibration-comps/LowLevelSkimmer.C	38515	2025-09-16	-
+archived_here	calibration-comps/Skimmer.C	10670	2025-08-23	-
+archived_here	calibration-comps/checklog.sh	265	2025-08-28	-
+archived_here	calibration-comps/dPhiAna.C	52283	2025-10-29	-
+archived_here	calibration-comps/dPhiAnaComp.C	82943	2025-10-30	-
+archived_here	calibration-comps/dijet.job	598	2025-08-28	-
+archived_here	calibration-comps/dijet.sh	602	2025-08-28	-
+archived_here	calibration-comps/dphiall.sh	1531	2025-08-25	-
+archived_here	calibration-comps/intersect.sh	147	2025-08-28	-
+archived_here	calibration-comps/lowlevel/MakeComp.C	58790	2025-09-16	-
+archived_here	calibration-comps/lowlevel/MakeHists.C	31145	2025-09-03	-
+archived_here	calibration-comps/lowlevel/comp.job	553	2025-08-28	-
+archived_here	calibration-comps/lowlevel/comp.sh	1516	2025-09-15	-
+archived_here	calibration-comps/macros/Fun4All_AuAuJets_Skimmer.C	17131	2025-08-21	-
+archived_here	calibration-comps/macros/Fun4All_AuAuJets_Skimmer_Pass2.C	15513	2025-08-19	-
+archived_here	calibration-comps/macros/data_skimmer.job	651	2025-08-18	-
+archived_here	calibration-comps/macros/fun4all-driver.sh	734	2025-08-18	-
+archived_here	calibration-comps/macros/logparse/Makefile	405	2025-08-21	-
+archived_here	calibration-comps/macros/logparse/parse.sh	1516	2025-08-21	-
+archived_here	calibration-comps/macros/logparse/parse_runs.cpp	8499	2025-08-21	-
+archived_here	calibration-comps/macros/logparse/summarize_runs.cpp	13474	2025-08-21	-
+archived_here	calibration-comps/macros/scripts/jet15_ana502_2024p022_v001.sh	948	2025-08-21	-
+archived_here	calibration-comps/macros/scripts/jet15_new_newcdbtag_v007.sh	946	2025-08-21	-
+archived_here	calibration-comps/macros/scripts/minbias_ana502_2024p022_v001.sh	949	2025-08-21	-
+archived_here	calibration-comps/macros/scripts/minbias_new_newcdbtag_v007.sh	947	2025-08-21	-
+archived_here	calibration-comps/makeargs.sh	1677	2025-08-23	-
+archived_here	calibration-comps/pT1pT2.C	9498	2025-09-19	-
+archived_here	calibration-comps/pt1pt2plots/pT1pT2.C	17459	2025-09-19	-
+archived_here	calibration-comps/pt1pt2plots/plottingDefs.h	4874	2025-09-19	-
+archived_here	calibration-comps/pt1pt2plots/quickplot.C	14003	2025-09-19	-
+archived_here	calibration-comps/rootfiles/quickplot.C	22039	2025-08-24	-
+archived_here	condor/jobs/data.job	717	2025-08-05	-
+archived_here	condor/jobs/data_merger.job	643	2025-08-07	-
+archived_here	condor/jobs/data_old.job	702	2025-07-29	-
+archived_here	condor/jobs/data_skimmer.job	707	2025-08-01	-
+archived_here	condor/jobs/data_skimmer_dsts.job	618	2025-08-04	-
+archived_here	condor/jobs/eptest.job	666	2025-08-07	-
+archived_here	condor/jobs/sim.job	699	2025-08-12	-
+archived_here	condor/jobs/sim_1.job	723	2025-07-28	-
+archived_here	condor/jobs/sim_2.job	723	2025-07-28	-
+archived_here	condor/jobs/sim_3.job	723	2025-07-28	-
+archived_here	condor/jobs/sim_4.job	723	2025-07-28	-
+archived_here	condor/scripts/eptest.sh	620	2025-08-07	-
+archived_here	condor/scripts/fun4all-driver.sh	789	2025-08-12	-
+archived_here	condor/scripts/fun4all-driverold.sh	796	2025-07-29	-
+archived_here	condor/scripts/fun4all-dst-driver.sh	565	2025-08-04	-
+archived_here	condor/scripts/run-merger.sh	892	2025-08-12	-
+archived_here	condor/scripts/sim-driver.sh	793	2025-08-11	-
+archived_here	condor/skimmers/Skimmer.C	11250	2025-08-05	-
+archived_here	condor/skimmers/counter/Counter.C	3804	2025-07-29	-
+archived_here	condor/skimmers/counter/counter.job	564	2025-07-29	-
+archived_here	condor/skimmers/counter/counter.sh	738	2025-07-29	-
+archived_here	condor/skimmers/merger.job	561	2025-07-28	-
+archived_here	condor/skimmers/merger.sh	682	2025-07-29	-
+archived_here	condor/skimmers/submerge.sh	310	2025-07-28	-
+archived_here	fun4all/Fun4All_AuAuJets.C	22867	2025-09-08	-
+archived_here	fun4all/Fun4All_AuAuJets_Flow.C	22551	2025-08-17	-
+archived_here	fun4all/Fun4All_AuAuJets_Merger.C	11735	2025-08-05	-
+archived_here	fun4all/Fun4All_AuAuJets_Pass1_EP.C	22730	2025-08-05	-
+archived_here	fun4all/Fun4All_AuAuJets_Pass2_EP.C	5197	2025-08-07	-
+archived_here	fun4all/Fun4All_AuAuJets_Sim.C	23713	2025-08-12	-
+archived_here	fun4all/Fun4All_AuAuJets_Skimmed.C	19428	2025-08-05	-
+archived_here	fun4all/Fun4All_AuAuJets_SkimmedDSTs.C	21860	2025-08-01	-
+archived_here	fun4all/Fun4All_AuAuJets_old.C	20842	2025-07-29	-
+archived_here	fun4all/rebuild.sh	149	2025-07-31	-
+archived_here	hijingAfterbuner/FlowCalc.C	14556	2025-08-13	-
+archived_here	hijingAfterbuner/FlowCalcTest.C	15304	2025-08-13	-
+archived_here	hijingAfterbuner/FlowPlot.C	5923	2025-08-12	-
+archived_here	hijingAfterbuner/FlowRotate.C	25627	2025-08-14	-
+archived_here	hijingAfterbuner/FlowSkimmer.C	11476	2025-08-12	-
+archived_here	hijingAfterbuner/flow-calc.sh	793	2025-08-12	-
+archived_here	hijingAfterbuner/flow-skimmer.sh	804	2025-08-12	-
+backed_up	hijingAfterbuner/flowAfterburner/Makefile.am	603	2025-08-12	software/coresoftware:upstream/SL7-final:generators/flowAfterburner/Makefile.am
+backed_up	hijingAfterbuner/flowAfterburner/autogen.sh	129	2025-08-12	dijet-ana-auau/src/coresoftware:origin/UE_Branch:generators/JEWEL/autogen.sh
+backed_up	hijingAfterbuner/flowAfterburner/configure.ac	477	2025-08-12	dijet-ana-auau/src/coresoftware:origin/UE_Branch:generators/flowAfterburner/configure.ac
+archived_here	hijingAfterbuner/flowAfterburner/flowAfterburner.cc	10684	2025-08-12	related later file, content differs: dijet-ana-auau/src/coresoftware:origin/UE_Branch:generators/flowAfterburner/flowAfterburner.cc [committed 2025-08-20]
+backed_up	hijingAfterbuner/flowAfterburner/flowAfterburner.h	543	2025-08-12	software/coresoftware:upstream/SL7-final:generators/flowAfterburner/flowAfterburner.h
+backed_up	hijingAfterbuner/flowAfterburner/main.cc	1966	2025-08-12	dijet-ana-auau/src/coresoftware:origin/UE_Branch:generators/flowAfterburner/main.cc
+backed_up	hijingAfterbuner/flowAfterburner/test.cc	3728	2025-08-12	dijet-ana-auau/src/coresoftware:origin/UE_Branch:generators/flowAfterburner/test.cc
+archived_here	hijingAfterbuner/flow_1.job	660	2025-08-12	-
+archived_here	hijingAfterbuner/flow_2.job	660	2025-08-12	-
+archived_here	hijingAfterbuner/flow_3.job	660	2025-08-12	-
+archived_here	hijingAfterbuner/flow_4.job	660	2025-08-12	-
+archived_here	hijingAfterbuner/flow_5.job	681	2025-08-12	-
+archived_here	hijingAfterbuner/flow_6.job	681	2025-08-12	-
+archived_here	hijingAfterbuner/flow_7.job	681	2025-08-12	-
+archived_here	hijingAfterbuner/flow_8.job	681	2025-08-12	-
+archived_here	hijingAfterbuner/flow_calc.job	643	2025-08-12	-
+archived_here	hijingAfterbuner/pythiaconf.cfg	1040	2025-08-14	-
+archived_here	hijingAfterbuner/reflow/FlowRotate.C	24729	2025-08-15	-
+archived_here	hijingAfterbuner/reflow/flow-rotate.sh	702	2025-08-15	-
+backed_up	hijingAfterbuner/reflow/flowAfterburner/Makefile.am	603	2025-08-15	software/coresoftware:upstream/SL7-final:generators/flowAfterburner/Makefile.am
+backed_up	hijingAfterbuner/reflow/flowAfterburner/autogen.sh	129	2025-08-15	dijet-ana-auau/src/coresoftware:origin/UE_Branch:generators/JEWEL/autogen.sh
+backed_up	hijingAfterbuner/reflow/flowAfterburner/configure.ac	477	2025-08-15	dijet-ana-auau/src/coresoftware:origin/UE_Branch:generators/flowAfterburner/configure.ac
+archived_here	hijingAfterbuner/reflow/flowAfterburner/flowAfterburner.cc	10684	2025-08-15	related later file, content differs: dijet-ana-auau/src/coresoftware:origin/UE_Branch:generators/flowAfterburner/flowAfterburner.cc [committed 2025-08-20]
+backed_up	hijingAfterbuner/reflow/flowAfterburner/flowAfterburner.h	543	2025-08-15	software/coresoftware:upstream/SL7-final:generators/flowAfterburner/flowAfterburner.h
+backed_up	hijingAfterbuner/reflow/flowAfterburner/main.cc	1966	2025-08-15	dijet-ana-auau/src/coresoftware:origin/UE_Branch:generators/flowAfterburner/main.cc
+backed_up	hijingAfterbuner/reflow/flowAfterburner/test.cc	3728	2025-08-15	dijet-ana-auau/src/coresoftware:origin/UE_Branch:generators/flowAfterburner/test.cc
+archived_here	hijingAfterbuner/reflow/flow_rotate.job	668	2025-08-15	-
+archived_here	hijingAfterbuner/reflow/phpythia8_10GeV_JS_MDC2.cfg	1037	2025-08-15	-
+archived_here	hijingAfterbuner/reflow/phpythia8_20GeV_JS_MDC2.cfg	1038	2025-08-15	-
+archived_here	hijingAfterbuner/reflow/phpythia8_30GeV_JS_MDC2.cfg	1037	2025-08-15	-
+archived_here	hijingAfterbuner/reflow/phpythia8_50GeV_JS_MDC2.cfg	1036	2025-08-15	-
+archived_here	macros/EPRes.C	5204	2025-08-07	-
+archived_here	macros/Seeds.C	13161	2025-07-29	-
+backed_up	macros/count.sh	0	2025-08-23	dijet-ana-auau/src/coresoftware:origin/UE_Branch:offline/QA/html/PLACE_HOLDER
+archived_here	macros/jobs/mergejob.job	725	2025-08-23	-
+archived_here	macros/jobs/skimjob0.job	683	2025-09-18	-
+archived_here	macros/jobs/skimjob1.job	684	2025-09-18	-
+archived_here	macros/jobs/skimjob2.job	678	2025-09-18	-
+archived_here	macros/jobs/skimjob3.job	666	2025-08-21	-
+archived_here	macros/macros/Fun4All_AuAuJets_Skimmer.C	18926	2025-09-18	-
+archived_here	macros/macros/Fun4All_AuAuJets_Skimmer_OldCalib.C	18859	2025-09-18	-
+archived_here	macros/macros/Fun4All_AuAuJets_Skimmer_Pass2.C	15312	2025-08-23	-
+archived_here	macros/macros/Fun4All_AuAuJets_Skimmer_Pass2_Minbias.C	15413	2025-08-23	-
+archived_here	macros/psicomp.C	6229	2025-08-07	-
+archived_here	macros/rootfiles/CompEntries.C	23851	2025-09-18	-
+archived_here	macros/rootfiles/doFitAndCalibUpdate.C	1566	2025-09-18	-
+archived_here	macros/scripts/jet15_ana502_2024p022_v001.sh	916	2025-09-18	-
+archived_here	macros/scripts/jet15_new_newcdbtag_v007.sh	925	2025-09-18	-
+archived_here	macros/scripts/merger.sh	1481	2025-08-23	-
+archived_here	macros/scripts/merger_minbias_ana502_2024p022_v001.sh	1042	2025-08-23	-
+archived_here	macros/scripts/merger_minbias_new_newcdbtag_v007.sh	1617	2025-08-23	-
+archived_here	macros/scripts/minbias_ana502_2024p022_v001.sh	944	2025-08-21	-
+archived_here	macros/scripts/minbias_new_newcdbtag_v007.sh	942	2025-08-21	-
+archived_here	macros/setup.sh	297	2025-08-21	-
+archived_here	rc-plots/deltaEt.C	9302	2025-08-12	-
+archived_here	rc-plots/v2_comp.C	10444	2025-07-28	-
+archived_here	sepd-calibration/macros/eventplane/README.org	5140	2026-01-22	-
+archived_here	sepd-calibration/macros/eventplane/macros/Fun4All_sEPD.C	3841	2026-01-23	related later file, content differs: jstg03/src/macros:upstream/QA-calorimeter-single-particle:calibrations/sepd/eventplane/macros/Fun4All_sEPD.C [committed 2026-10-30]
+archived_here	sepd-calibration/macros/eventplane/scripts/genFun4All.sh	1212	2026-01-22	related later file, content differs: jstg03/src/macros:upstream/QA-calorimeter-single-particle:calibrations/sepd/eventplane/scripts/genFun4All.sh [committed 2026-10-30]
+archived_here	sepd-calibration/macros/eventplane/scripts/genQVecCalib.sh	1104	2026-01-22	related later file, content differs: jstg03/src/macros:upstream/QA-calorimeter-single-particle:calibrations/sepd/eventplane/scripts/genQVecCalib.sh [committed 2026-10-30]
+archived_here	sepd-calibration/macros/eventplane/scripts/out/stage-QA/Fun4All_sEPD.C	3828	2026-01-22	also in a colleague's fork, not ours to keep: Dijet-AuAu-PPG08/sepd-calibration/macros/sPHENIX-macros:origin/sEPD-Calib-Gen:calibrations/sepd/eventplane/macros/Fun4All_sEPD.C
+archived_here	sepd-calibration/macros/eventplane/scripts/out/stage-QA/genFun4All.sh	1005	2026-01-22	also in a colleague's fork, not ours to keep: Dijet-AuAu-PPG08/sepd-calibration/macros/sPHENIX-macros:origin/sEPD-Calib-Gen:calibrations/sepd/eventplane/scripts/genFun4All.sh
+archived_here	sepd-calibration/macros/eventplane/scripts/out/stage-QA/genFun4All.sub	571	2026-01-22	-
+archived_here	sepd-calibration/macros/eventplane/scripts/out/stage-QVecCalib/ApplyFlattening/genQVecCalib.sub	664	2026-01-22	-
+archived_here	sepd-calibration/macros/eventplane/scripts/out/stage-QVecCalib/ApplyRecentering/genQVecCalib.sub	666	2026-01-22	-
+archived_here	sepd-calibration/macros/eventplane/scripts/out/stage-QVecCalib/ComputeRecentering/genQVecCalib.sub	670	2026-01-22	-
+archived_here	sepd-calibration/macros/eventplane/scripts/out/stage-QVecCalib/genQVecCalib.sh	969	2026-01-22	also in a colleague's fork, not ours to keep: Dijet-AuAu-PPG08/sepd-calibration/macros/sPHENIX-macros:origin/sEPD-Calib-Gen:calibrations/sepd/eventplane/scripts/genQVecCalib.sh
+archived_here	sepd-calibration/macros/eventplane/scripts/runProd.py	31855	2026-01-22	related later file, content differs: jstg03/src/macros:upstream/QA-calorimeter-single-particle:calibrations/calo/calo_cdb/scripts/runProd.py [committed 2026-11-12]
+archived_here	sepd-calibration/macros/eventplane/scripts/run_calib.sh	776	2026-01-22	-
+archived_here	sepd-calibration/macros/eventplane/scripts/test/stage-QA/Fun4All_sEPD.C	3828	2026-01-22	also in a colleague's fork, not ours to keep: Dijet-AuAu-PPG08/sepd-calibration/macros/sPHENIX-macros:origin/sEPD-Calib-Gen:calibrations/sepd/eventplane/macros/Fun4All_sEPD.C
+archived_here	sepd-calibration/macros/eventplane/scripts/test/stage-QA/genFun4All.sh	1212	2026-01-22	-
+archived_here	sepd-calibration/macros/eventplane/scripts/test/stage-QA/genFun4All.sub	572	2026-01-22	-
+archived_here	sepd-calibration/macros/eventplane/scripts/test/stage-QVecCalib/ApplyFlattening/genQVecCalib.sub	666	2026-01-22	-
+archived_here	sepd-calibration/macros/eventplane/scripts/test/stage-QVecCalib/ApplyRecentering/genQVecCalib.sub	668	2026-01-22	-
+archived_here	sepd-calibration/macros/eventplane/scripts/test/stage-QVecCalib/ComputeRecentering/genQVecCalib.sub	672	2026-01-22	-
+archived_here	sepd-calibration/macros/eventplane/scripts/test/stage-QVecCalib/genQVecCalib.sh	1104	2026-01-22	-
+archived_here	sepd-calibration/macros/sPHENIX-macros/eventplane/scripts/runProd.py	31483	2026-01-22	-
+archived_here	sepd-calibration/src/sepd_eventplanecalib/GenQVecCDB.cc	1280	2026-01-22	-
+archived_here	sepd-calibration/src/sepd_eventplanecalib/GenQVecCalib.cc	1729	2026-01-22	-
+archived_here	sepd-calibration/src/sepd_eventplanecalib/Makefile.am	1343	2026-01-22	related later file, content differs: dijet-ana-auau/src/coresoftware:origin/UE_Branch:calibrations/sepd/sepd_eventplanecalib/Makefile.am [committed 2026-02-08]
+archived_here	sepd-calibration/src/sepd_eventplanecalib/QVecCDB.cc	6604	2026-01-22	-
+archived_here	sepd-calibration/src/sepd_eventplanecalib/QVecCDB.h	5315	2026-01-22	-
+archived_here	sepd-calibration/src/sepd_eventplanecalib/QVecCalib.cc	43242	2026-01-22	related later file, content differs: dijet-ana-auau/src/coresoftware:origin/UE_Branch:calibrations/sepd/sepd_eventplanecalib/QVecCalib.cc [committed 2026-04-11]
+archived_here	sepd-calibration/src/sepd_eventplanecalib/QVecCalib.h	14021	2026-01-22	related later file, content differs: dijet-ana-auau/src/coresoftware:origin/UE_Branch:calibrations/sepd/sepd_eventplanecalib/QVecCalib.h [committed 2026-04-11]
+archived_here	sepd-calibration/src/sepd_eventplanecalib/QVecDefs.h	1350	2026-01-22	related later file, content differs: dijet-ana-auau/src/coresoftware:origin/UE_Branch:calibrations/sepd/sepd_eventplanecalib/QVecDefs.h [committed 2026-02-21]
+backed_up	sepd-calibration/src/sepd_eventplanecalib/autogen.sh	191	2026-01-22	dijet-ana-auau/src/coresoftware:origin/UE_Branch:calibrations/calorimeter/calo_cdb/autogen.sh
+archived_here	sepd-calibration/src/sepd_eventplanecalib/configure.ac	376	2026-01-22	related later file, content differs: dijet-ana-auau/src/coresoftware:origin/UE_Branch:calibrations/sepd/sepd_eventplanecalib/configure.ac [committed 2026-02-04]
+archived_here	sepd-calibration/src/sepd_eventplanecalib/sEPD_TreeGen.cc	8188	2026-01-22	related later file, content differs: software/coresoftware:upstream/master:calibrations/sepd/sepd_eventplanecalib/sEPD_TreeGen.cc [committed 2026-11-02]
+archived_here	sepd-calibration/src/sepd_eventplanecalib/sEPD_TreeGen.h	4492	2026-01-22	related later file, content differs: software/coresoftware:upstream/master:calibrations/sepd/sepd_eventplanecalib/sEPD_TreeGen.h [committed 2026-11-02]
+archived_here	working/TreeParse.C	7807	2025-08-23	-
+archived_here	working/datav3/Plotter.C	10599	2025-07-30	-
+archived_here	working/datav3/merged/PlotMean.C	5957	2025-07-30	-
+archived_here	working/datav3/merged/Plotter.C	10619	2025-08-12	-
+archived_here	working/datav3/merger.job	569	2025-07-30	-
+archived_here	working/datav3/merger.sh	682	2025-07-30	-
+archived_here	working/datav3/submerge.sh	310	2025-07-30	-
+archived_here	working/datav3/vnhistos/Plotter.C	13035	2025-07-30	-
+archived_here	working/datav4/EPRes.C	10073	2025-08-07	-
+archived_here	working/datav4/EPRes_Test.C	9175	2025-08-07	-
+archived_here	working/datav4/Psi2Plot.C	3549	2025-08-04	-
+archived_here	working/datav4/Skimmer.C	11250	2025-08-07	-
+archived_here	working/datav4/dans_sim_trees/RandomSampler.C	61	2025-08-11	-
+archived_here	working/datav4/dans_sim_trees/Skimmer.C	13839	2025-08-11	-
+archived_here	working/datav4/dans_sim_trees/dPhiEtaCutsSim.C	51881	2025-10-29	-
+archived_here	working/datav4/dans_sim_trees/quickskim.job	616	2025-08-07	-
+archived_here	working/datav4/dans_sim_trees/skim.sh	686	2025-08-07	-
+archived_here	working/datav4/dbquery.py	2987	2025-08-07	-
+archived_here	working/datav4/dphi/dPhiPlot.C	9996	2025-08-04	-
+archived_here	working/datav4/merger.job	570	2025-08-07	-
+archived_here	working/datav4/merger.sh	970	2025-08-07	-
+archived_here	working/datav4/psicomp.C	6452	2025-08-07	-
+archived_here	working/datav4/submerge.sh	310	2025-08-04	-

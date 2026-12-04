@@ -1,0 +1,12 @@
+initialDir          = /sphenix/user/tmengel/AuAu-Dijets/skimmer
+Universe            = vanilla
+Executable          = $(initialDir)/scripts/merger.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 4GB
+Priority            = 20
+condorDir           = $(initialDir)/logs
+Output              = $(condorDir)/merge_jet15/merge-$(production)-$(PROCESS)-$(run).out
+Error               = $(condorDir)/merge_jet15/merge-$(production)-$(PROCESS)-$(run).err
+Log                 = /tmp/condor-merge_jet15-merge-$(production)-$(PROCESS)-$(run).log
+Arguments           = "$(run) $(inpath) $(production) $(dsttype) $(infile)"
+Queue run, inpath, production, dsttype infile from $(initialDir)/args/mergeargs.list

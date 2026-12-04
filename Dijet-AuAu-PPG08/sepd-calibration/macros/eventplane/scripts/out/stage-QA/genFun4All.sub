@@ -1,0 +1,6 @@
+executable     = genFun4All.sh
+arguments      = /gpfs/mnt/gpfs02/sphenix/user/tmengel/Dijet-AuAu-PPG08/sepd-calibration/macros/eventplane/macros/Fun4All_sEPD.C $(input_dst) test-$(ClusterId)-$(Process).root tree-$(ClusterId)-$(Process).root 0 ProdA_2024 /gpfs/mnt/gpfs02/sphenix/user/tmengel/Dijet-AuAu-PPG08/sepd-calibration/macros/eventplane/scripts/out/stage-QA/output
+log            = /tmp/tmengel/dump/job-$(ClusterId)-$(Process).log
+output         = stdout/job-$(ClusterId)-$(Process).out
+error          = error/job-$(ClusterId)-$(Process).err
+request_memory = 3GB

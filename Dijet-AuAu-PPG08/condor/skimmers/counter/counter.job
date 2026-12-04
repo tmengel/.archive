@@ -1,0 +1,12 @@
+initialDir          = /sphenix/user/tmengel/AuAu-Dijets/condor/macros
+Universe            = vanilla
+Executable          = $(initialDir)/counter.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 4GB
+Priority            = 20
+condorDir           = /sphenix/user/tmengel/AuAu-Dijets/condor/macros
+Output              = $(condorDir)/logs/$(PROCESS).out
+Error               = $(condorDir)/logs/$(PROCESS).err
+Log                 = /tmp/$(PROCESS)-$(USER).log
+Arguments           = "$(DIR)"
+Queue DIR, from $(condorDir)/skimmedfiles.list

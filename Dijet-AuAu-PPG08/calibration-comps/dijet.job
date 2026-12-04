@@ -1,0 +1,12 @@
+initialDir          = /sphenix/user/tmengel/AuAu-Dijets/calibcomp
+Universe            = vanilla
+Executable          = $(initialDir)/dijet.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 4GB
+Priority            = 20
+condorDir           = $(initialDir)/logsv3
+Output              = $(condorDir)/dijet-$(production)-$(PROCESS).out
+Error               = $(condorDir)/dijet-$(production)-$(PROCESS).err
+Log                 = /tmp/condor-dijet-$(production)-$(PROCESS).log
+Arguments           = "$(infile) $(outfile)"
+Queue infile, outfile from $(initialDir)/args.list

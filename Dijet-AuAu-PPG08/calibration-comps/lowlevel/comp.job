@@ -1,0 +1,12 @@
+initialDir          =/sphenix/user/tmengel/AuAu-Dijets/calibcomp/lowlevel
+Universe            = vanilla
+Executable          = $(initialDir)/comp.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 4GB
+Priority            = 20
+condorDir           = $(initialDir)/logs
+Output              = $(condorDir)/comp-$(run)-$(PROCESS).out
+Error               = $(condorDir)/comp-$(run)-$(PROCESS).err
+Log                 = /tmp/condor-comp-$(run)-$(PROCESS).log
+Arguments           = "$(run)"
+Queue run from $(initialDir)/runs.list

@@ -1,0 +1,12 @@
+initialDir          =/sphenix/user/tmengel/AuAu-Dijets/new-jetsub/datav4/dans_sim_trees
+Universe            = vanilla
+Executable          = $(initialDir)/skim.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 10GB
+Priority            = 20
+condorDir           = /sphenix/user/tmengel/AuAu-Dijets/new-jetsub/datav4/dans_sim_trees
+Output              = $(condorDir)/logs/skim-jet$(PROCESS).out
+Error               = $(condorDir)/logs/skim-jet$(PROCESS).err
+Log                 = /tmp/skim-jet$(PROCESS)-$(USER).log
+Arguments           = "$(FILE)"
+Queue FILE from $(condorDir)/args.list

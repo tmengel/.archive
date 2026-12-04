@@ -1,0 +1,12 @@
+initialDir          = /sphenix/user/tmengel/AuAu-Dijets/condor/flow_valid/reflow
+Universe            = vanilla
+Executable          = $(initialDir)/flow-rotate.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 20GB
+Priority            = 20
+condorDir           = /sphenix/user/tmengel/AuAu-Dijets/condor/flow_valid/reflow
+Output              = $(condorDir)/logs/reflow-$(PROCESS).out
+Error               = $(condorDir)/logs/reflow-$(PROCESS).err
+Log                 = /tmp/reflow-condor-$(PROCESS)-$(USER).log
+Arguments           = "$(FACTOR) $(INFILE) $(OUTFILE) $(CONF)"
+Queue FACTOR, INFILE, OUTFILE, CONF from $(condorDir)/args.list

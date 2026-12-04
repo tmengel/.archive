@@ -1,0 +1,12 @@
+initialDir          = /sphenix/user/tmengel/AuAu-Dijets/skimmer
+Universe            = vanilla
+Executable          = $(initialDir)/scripts/jet15_new_newcdbtag_v007.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 10GB
+Priority            = 20
+condorDir           = $(initialDir)/logs
+Output              = $(condorDir)/jet15_new_newcdbtag_v007/skim-$(PROCESS).out
+Error               = $(condorDir)/jet15_new_newcdbtag_v007/skim-$(PROCESS).err
+Log                 = /tmp/condor-jet15_new_newcdbtag_v007-skim-$(PROCESS)-$(User).log
+Arguments           = "$(FILE)"
+Queue FILE from $(initialDir)/args/new_newcdbtag_v007_calofitting.list

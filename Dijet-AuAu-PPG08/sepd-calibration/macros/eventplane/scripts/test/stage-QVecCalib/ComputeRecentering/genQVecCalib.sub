@@ -1,0 +1,6 @@
+executable     = /gpfs/mnt/gpfs02/sphenix/user/tmengel/Dijet-AuAu-PPG08/sepd-calibration/macros/eventplane/scripts/test/stage-QVecCalib/genQVecCalib.sh
+arguments      = /gpfs/mnt/gpfs02/sphenix/user/tmengel/Dijet-AuAu-PPG08/sepd-calibration/install/bin/GenQVecCalib $(input_tree) $(input_QA) $(input_calib) ComputeRecentering /gpfs/mnt/gpfs02/sphenix/user/tmengel/Dijet-AuAu-PPG08/sepd-calibration/macros/eventplane/scripts/test/stage-QVecCalib/ComputeRecentering/output
+log            = /tmp/tmengel/dump/job-$(ClusterId)-$(Process).log
+output         = stdout/job-$(ClusterId)-$(Process).out
+error          = error/job-$(ClusterId)-$(Process).err
+request_memory = 0.5GB

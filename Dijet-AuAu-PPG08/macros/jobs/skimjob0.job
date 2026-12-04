@@ -1,0 +1,12 @@
+initialDir          = /sphenix/user/tmengel/AuAu-Dijets/skimmer
+Universe            = vanilla
+Executable          = $(initialDir)/scripts/jet15_ana502_2024p022_v001.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 10GB
+Priority            = 20
+condorDir           = $(initialDir)/logs
+Output              = $(condorDir)/jet15_ana502_2024p022_v001/skim-$(PROCESS).out
+Error               = $(condorDir)/jet15_ana502_2024p022_v001/skim-$(PROCESS).err
+Log                 = /tmp/condor-jet15_ana502_2024p022_v001-skim-$(PROCESS)-$(User).log
+Arguments           = "$(FILE)"
+Queue FILE from $(initialDir)/args/ana502_2024p022_v001_calofitting_54912.list
