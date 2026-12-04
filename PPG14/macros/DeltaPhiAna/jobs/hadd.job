@@ -1,0 +1,15 @@
+initialDir          = /sphenix/user/tmengel/DeltaPhiAna/
+Universe            = vanilla
+myName              = hadder
+Executable          = $(initialDir)/scripts/$(myName).sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 2GB
+Priority            = 20
+argFile            = $(initialDir)/lists/run31_skimmed_jet20_all.list
+outDir              = $(initialDir)/rootfiles/run31_skimmed_jet20
+condorDir           = $(initialDir)/logs/$(myName)
+Output              = $(condorDir)/$(Process).out
+Error               = $(condorDir)/$(Process).err
+Log                 = /tmp/condor-tmengel.log
+Arguments           = "$(list) $(outDir)"
+Queue list from $(argFile)

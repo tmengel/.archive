@@ -1,0 +1,8 @@
+# data and build products never belong in this archive
+*.root
+*.so
+*.o
+*.pcm
+*.d
+build/
+install/

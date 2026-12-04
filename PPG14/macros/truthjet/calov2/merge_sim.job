@@ -1,0 +1,11 @@
+initialDir          = /sphenix/user/tmengel/PPG14/macros/truthjet/calov2
+Universe            = vanilla
+Executable          = $(initialDir)/merge_sim.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 2GB
+Priority            = 20
+condorDir           = $(initialDir)
+Output              = $(condorDir)/job_merge_sim.out
+Error               = $(condorDir)/job_merge_sim.err
+Log                 = /tmp/condor-tmengel.log
+Queue 1

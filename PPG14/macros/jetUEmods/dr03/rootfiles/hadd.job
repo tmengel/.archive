@@ -1,0 +1,11 @@
+initialDir          = /sphenix/user/tmengel/PPG14/macros/jetUEmods/dr03/rootfiles
+Universe            = vanilla
+Executable          = $(initialDir)/hadder.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 4GB
+Priority            = 20
+condorDir           = $(initialDir)
+Output              = $(initialDir)/hadd.out
+Error               = $(initialDir)/hadd.err
+Log                 = /tmp/condorjob-tmengel.log
+Queue 1

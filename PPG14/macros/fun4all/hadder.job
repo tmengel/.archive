@@ -1,0 +1,16 @@
+initialDir          = /sphenix/user/tmengel/PPG14/macros/fun4all
+Universe            = vanilla
+Executable          = $(initialDir)/hadder.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 4GB
+Priority            = 20
+runNum              = 0
+batch_name          = $(runNum)
+condorDir           = $(initialDir)/logs/hadder/$(runNum)
+Output              = $(condorDir)/$(PROCESS).out
+Error               = $(condorDir)/$(PROCESS).err
+Log                 = /tmp/condorjob-tmengel.log
+argFile             = $(initialDir)/lists/hadder/anatree-000$(runNum).list
+outDir              = /sphenix/tg/tg01/jets/tmengel/run2auau/ana509_2024p022_v001/anatrees_dr03_merged/$(runNum)
+Arguments           = "$(argFile) $(outDir) $(runNum)"
+Queue 1

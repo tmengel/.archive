@@ -1,0 +1,12 @@
+initialDir          = /sphenix/user/tmengel/PPG14/macros/jetUEmods/dr03
+Universe            = vanilla
+Executable          = $(initialDir)/parser.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 4GB
+Priority            = 20
+condorDir           = $(initialDir)/logs
+Output              = $(condorDir)/$(runNum).out
+Error               = $(condorDir)/$(runNum).err
+Log                 = /tmp/condorjob-tmengel.log
+Arguments           = "$(runNum)"
+Queue runNum from $(initialDir)/runs.list

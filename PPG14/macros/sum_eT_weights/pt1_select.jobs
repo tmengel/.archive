@@ -1,0 +1,12 @@
+initialDir          = /sphenix/user/tmengel/PPG14/macros/sum_eT_weights
+Universe            = vanilla
+Executable          = $(initialDir)/pt1_select_all.sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 3GB
+Priority            = 20
+condorDir           = $(initialDir)/logs
+Output              = $(condorDir)/pt1-$(Process).out
+Error               = $(condorDir)/pt1-$(Process).err
+Log                 = /tmp/condor-tmengel.log
+Arguments           = "$(Process)"
+Queue 4

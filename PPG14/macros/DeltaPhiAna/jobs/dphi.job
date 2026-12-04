@@ -1,0 +1,13 @@
+initialDir          = /sphenix/user/tmengel/DeltaPhiAna/
+Universe            = vanilla
+myName              = dphi
+Executable          = $(initialDir)/scripts/$(myName).sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 2GB
+Priority            = 20
+condorDir           = $(initialDir)/logs/$(myName)
+Output              = $(condorDir)/$(Process).out
+Error               = $(condorDir)/$(Process).err
+Log                 = /tmp/condor-tmengel.log
+Arguments           = $(Process)
+Queue 50

@@ -1,0 +1,16 @@
+initialDir          = /sphenix/user/tmengel/DeltaPhiAna/
+Universe            = vanilla
+myName              = skimmer
+Executable          = $(initialDir)/scripts/$(myName).sh
+PeriodicHold        = (NumJobStarts>=1 && JobStatus == 1)
+request_memory      = 2GB
+Priority            = 20
+batch_name          = whatever_name
+outputDir           = /sphenix/tg/tg01/jets/tmengel/mdc2/run31/scaled
+argList              = $(initialDir)/lists/alist.list
+condorDir           = $(initialDir)/logs/$(batch_name)
+Output              = $(condorDir)/$(myName)-$(Process).out
+Error               = $(condorDir)/$(myName)-$(Process).err
+Log                 = /tmp/condor-tmengel.log
+Arguments           = "$(list) $(outputDir)"
+Queue list from $(argList)
