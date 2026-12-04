@@ -25,8 +25,10 @@ and the top-level `setup.sh`.
 
 So a module here may hold only some of its files. The rest are at the locations in the manifest.
 
-Not archived at all:
-- ROOT files, plots, logs.
+Not in this repository:
+- ROOT files of 100 MB or more (688 files, 1,050.7 GB) were moved on 2026-12-04 to
+  `/sphenix/tg/tg01/jets/tmengel/archive/PPG14`, at the same paths, with a `MANIFEST.tsv` and `md5sums.txt`.
+- Smaller ROOT files, plots and logs.
 - The 8,724 `.list` input lists. `macros/truthjet/fun4all_sim/lists*/makelists.sh` regenerates them.
 - Generated autotools files (`configure`, `Makefile.in`, `aclocal.m4`) and build and install trees.
 - `macros/dijet-unfolding`, a clean, fully pushed clone of `github.com/danjlis/dijet-unfolding` at commit
