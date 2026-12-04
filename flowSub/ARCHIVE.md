@@ -13,8 +13,8 @@ embedding production, whose recipe was also copied to `/sphenix/user/tmengel/emb
 
 ## What is here
 
-The 235 code files (macros, scripts, condor job files, module sources, docs) that were not committed
-anywhere: the 26 files modified since flowSub's last commit (2026-09-18) and everything added after it.
+The 239 code files (macros, scripts, condor job files, module sources, docs) that were not committed
+anywhere on a current branch: the 26 files modified since flowSub's last commit (2026-09-18) and everything added after it.
 
 Areas: `condor/`, `crosschecks/` (mostly `uecomp`), `docs/`, `macros/`, `src/` (`jetbackground`,
 `jetbackground_alt`, `myana`, `rhoflow`, ...), `tools/`, plus `README.md`, `STATUS.md` and `setup.sh`.
@@ -25,8 +25,8 @@ Areas: `condor/`, `crosschecks/` (mostly `uecomp`), `docs/`, `macros/`, `src/` (
 
 | status | files | meaning |
 |---|---|---|
-| `archived_here` | 235 | stored in this directory |
-| `backed_up` | 130 | identical content committed on a remote branch; `location_of_copy` gives `repo:branch:path` |
+| `archived_here` | 239 | stored in this directory |
+| `backed_up` | 126 | identical content committed on a remote branch; `location_of_copy` gives `repo:branch:path` |
 
 The flowSub git history itself is `github.com/tmengel/flowSub` (3 commits, last 2026-09-18); 15 of the
 backed-up files are there unchanged. For 11 files in `src/jetbackground` and `src/myana` a later file with

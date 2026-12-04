@@ -225,8 +225,8 @@ backed_up	src/jetbackground/TowerBackgroundv1.h	1425	2026-09-18	dijet-ana-auau/s
 backed_up	src/jetbackground/TowerBackgroundv1LinkDef.h	85	2026-09-18	dijet-ana-auau/src/coresoftware:origin/UE_Branch:offline/packages/jetbackground/TowerBackgroundv1LinkDef.h
 archived_here	src/jetbackground/TowerRho.h	2201	2026-09-19	related later file, content differs: JetUESub-JSTG-TF03:origin/update-analysis-code:macros/data/src/jetbackground/TowerRho.h [committed 2026-12-03]
 backed_up	src/jetbackground/TowerRhoLinkDef.h	76	2026-09-18	dijet-ana-auau/src/coresoftware:origin/UE_Branch:offline/packages/jetbackground/TowerRhoLinkDef.h
-backed_up	src/jetbackground/TowerRhoToBackground.cc	9711	2026-10-09	jstg03/mbd_validation_study/coresoftware:origin/jstgtf03:offline/packages/jetbackground/TowerRhoToBackground.cc
-backed_up	src/jetbackground/TowerRhoToBackground.h	5117	2026-10-09	jstg03/mbd_validation_study/coresoftware:origin/jstgtf03:offline/packages/jetbackground/TowerRhoToBackground.h
+archived_here	src/jetbackground/TowerRhoToBackground.cc	9711	2026-10-09	same content as an older commit of jstg03/mbd_validation_study/coresoftware:origin/jstgtf03:offline/packages/jetbackground/TowerRhoToBackground.cc; not on the branch tip any more
+archived_here	src/jetbackground/TowerRhoToBackground.h	5117	2026-10-09	same content as an older commit of jstg03/mbd_validation_study/coresoftware:origin/jstgtf03:offline/packages/jetbackground/TowerRhoToBackground.h; not on the branch tip any more
 archived_here	src/jetbackground/TowerRhov1.cc	1465	2026-09-19	related later file, content differs: JetUESub-JSTG-TF03:origin/update-analysis-code:macros/data/src/jetbackground/TowerRhov1.cc [committed 2026-12-03]
 archived_here	src/jetbackground/TowerRhov1.h	2065	2026-09-19	related later file, content differs: JetUESub-JSTG-TF03:origin/update-analysis-code:macros/data/src/jetbackground/TowerRhov1.h [committed 2026-12-03]
 backed_up	src/jetbackground/TowerRhov1LinkDef.h	78	2026-09-18	dijet-ana-auau/src/coresoftware:origin/UE_Branch:offline/packages/jetbackground/TowerRhov1LinkDef.h
@@ -253,8 +253,8 @@ backed_up	src/jetbase/Jet.cc	1792	2026-09-18	dijet-ana-auau/src/coresoftware:ori
 backed_up	src/jetbase/Jet.h	10596	2026-09-18	dijet-ana-auau/src/coresoftware:origin/master:offline/packages/jetbase/Jet.h
 backed_up	src/jetbase/JetAlgo.cc	163	2026-09-18	dijet-ana-auau/src/coresoftware:origin/UE_Branch:offline/packages/jetbase/JetAlgo.cc
 backed_up	src/jetbase/JetAlgo.h	901	2026-09-18	dijet-ana-auau/src/coresoftware:origin/UE_Branch:offline/packages/jetbase/JetAlgo.h
-backed_up	src/jetbase/JetCalib.cc	19355	2026-09-18	dijet-ana-auau/src/coresoftware:origin/master:offline/packages/jetbase/JetCalib.cc
-backed_up	src/jetbase/JetCalib.h	4248	2026-09-18	dijet-ana-auau/src/coresoftware:origin/master:offline/packages/jetbase/JetCalib.h
+archived_here	src/jetbase/JetCalib.cc	19355	2026-09-18	same content as an older commit of dijet-ana-auau/src/coresoftware:origin/master:offline/packages/jetbase/JetCalib.cc; not on the branch tip any more
+archived_here	src/jetbase/JetCalib.h	4248	2026-09-18	same content as an older commit of dijet-ana-auau/src/coresoftware:origin/master:offline/packages/jetbase/JetCalib.h; not on the branch tip any more
 backed_up	src/jetbase/JetContainer.cc	1697	2026-09-18	dijet-ana-auau/src/coresoftware:origin/UE_Branch:offline/packages/jetbase/JetContainer.cc
 backed_up	src/jetbase/JetContainer.h	7099	2026-09-18	dijet-ana-auau/src/coresoftware:origin/master:offline/packages/jetbase/JetContainer.h
 backed_up	src/jetbase/JetContainerLinkDef.h	80	2026-09-18	dijet-ana-auau/src/coresoftware:origin/UE_Branch:offline/packages/jetbase/JetContainerLinkDef.h
