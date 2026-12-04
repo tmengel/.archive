@@ -33,12 +33,22 @@ backed-up files are there unchanged. For 11 files in `src/jetbackground` and `sr
 the same name exists elsewhere (noted in `location_of_copy`), but its content differs, so the flowSub
 version is kept here.
 
-In the tg01 archive (`/sphenix/tg/tg01/jets/tmengel/archive/flowSub`, with its own README, a
-`MANIFEST.tsv` and `md5sums.txt`): ROOT files, plots, text outputs, and the condor logs and `.list`
-files as tarballs.
+For the files backed up in `github.com/tmengel/coresoftware`, `location_of_copy` names the branch of the
+local clone where the copy was found; some of those branches have moved or been deleted on GitHub since.
+On 2026-12-04 every one of them was checked to be identical to a file on a current branch tip of the fork
+(`jstgtf03`, `master`, `ppg14` or `ppg14-forapurva-20260817`); four that were only in older commits are
+stored here instead and say so in `location_of_copy`.
 
-Deleted on 2026-12-04: build and install trees (`build/`, `install/`, `install_rhoflow/`) and generated
-autotools files, and `MDC2/`, a clean clone of `github.com/sPHENIX-Collaboration/MDC2` at commit `5fe009cc`.
+In the tg01 archive (`/sphenix/tg/tg01/jets/tmengel/archive/flowSub`, with its own README, a
+`MANIFEST.tsv` and `md5sums.txt`): ROOT files, plots, text outputs and the two `.list` files, plus
+`condor_logs.tar.gz` with the 22,534 condor and chain logs.
+
+Deleted on 2026-12-04: build and install trees (`build/`, `install/`, `install_rhoflow/`, ACLiC outputs, two
+binaries in `crosschecks/uecomp/bin/`) and generated autotools files, and `MDC2/`, a clean clone of
+`github.com/sPHENIX-Collaboration/MDC2` at commit `5fe009cc`. The embedding production's own condor logs
+(`condor/logs/embedcalo`, with the PYTHIA seeds) had already been deleted on 2026-11-20; see
+`/sphenix/tg/tg01/jets/tmengel/hijing_emb/truth_regen/seeds_regenerated_20261120.txt` for the seeds that
+were recovered.
 
 ## Paths inside the code
 
