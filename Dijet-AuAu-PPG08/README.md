@@ -34,9 +34,10 @@ copies of files in `sepd-calibration/macros/eventplane/`.
 | `backed_up` | 14 | identical content on a current GitHub branch (10 in `tmengel/coresoftware`, 4 in `sPHENIX-Collaboration/coresoftware` `SL7-final`); `location_of_copy` gives `repo:branch:path` as found in the local clones |
 
 In the tg01 archive (`/sphenix/tg/tg01/jets/tmengel/archive/Dijet-AuAu-PPG08`, with its own README, a
-`MANIFEST.tsv` and `md5sums.txt`): the full-year random-cone trees `working/datav3/merged/2024.root`, the small
-result ROOT files, plots and text outputs, and the logs and `.list` files as tarballs.
+`MANIFEST.tsv` and `md5sums.txt`): the random-cone trees of `working/datav3/merged` (the full-year
+`2024.root` and the 53 per-run files), the small result ROOT files, plots and text outputs, and the logs and
+`.list` files as tarballs.
 
 Deleted on 2026-12-04 (see the tg01 README for the reasons): the copies of Dan Lis's HIJING-embedded v13 trees
-(originals in `/sphenix/tg/tg01/jets/dlis/sim/hijing/v13/`), per-run and intermediate ROOT files, test
-outputs, build and install trees, and the `sPHENIX-macros` clone.
+(byte-identical to the originals in `/sphenix/tg/tg01/jets/dlis/sim/hijing/v13/`), intermediate ROOT files,
+test outputs, build and install trees, and the `sPHENIX-macros` clone.
